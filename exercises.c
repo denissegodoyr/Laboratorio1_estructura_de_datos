@@ -142,17 +142,14 @@ int parentesisBalanceados(char *cadena) {
       }
 
       if (pilaAux==NULL) {
-         return 0
+         return 0 ;
       }
       
       
       
    }
 
-
-
-
-
+   
    return 0;
 }
 
