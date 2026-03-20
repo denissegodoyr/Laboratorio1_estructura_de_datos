@@ -145,3 +145,16 @@ exercises.c:145:18: error: expected ‘;’ before ‘}’ token
   146 |       }
       |       ~           
 a833ba7
+Fri Mar 20 10:32:32 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:145:18: error: expected ‘;’ before ‘}’ token
+  145 |          return 0
+      |                  ^
+      |                  ;
+  146 |       }
+      |       ~           
+5968758
