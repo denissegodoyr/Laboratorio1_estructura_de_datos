@@ -60,3 +60,34 @@ Fri Mar 20 10:05:15 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 b31a447
+Fri Mar 20 10:29:52 PM UTC 2026: 
+ exercises.c | 26 ++++++++++++++++++++++++++
+ 1 file changed, 26 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:137:20: error: stray ‘\’ in program
+  137 |    for(int i=0; i!=\0; i++) {
+      |                    ^
+exercises.c:141:15: error: passing argument 1 of ‘push’ from incompatible pointer type [-Wincompatible-pointer-types]
+  141 |          push(puntero) ;
+      |               ^~~~~~~
+      |               |
+      |               char *
+In file included from exercises.c:7:
+stack.h:11:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘char *’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |           ~~~~~~~^~~~~
+exercises.c:141:10: error: too few arguments to function ‘push’
+  141 |          push(puntero) ;
+      |          ^~~~
+stack.h:11:6: note: declared here
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |      ^~~~
+exercises.c:145:18: error: expected ‘;’ before ‘}’ token
+  145 |          return 0
+      |                  ^
+      |                  ;
+  146 |       }
+      |       ~           
+44f6bba
