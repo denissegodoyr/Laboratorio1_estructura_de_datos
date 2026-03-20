@@ -128,14 +128,9 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 
 int parentesisBalanceados(char *cadena) {
    Stack* pilaAux=create_stack() ;
-
-   char parentesis1= '(' ;
-   char corchete1='[' ;
-   char llave1='{' ;
-   
    
    for(int i=0; i!='\0'; i++) {
-      if (cadena[i]==parentesis1 || cadena[i]==corchete1 || cadena[i]==llave1) {
+      if (cadena[i]=='(' || cadena[i]=='[' || cadena[i]=='{') {
          char *puntero= (char*) malloc(sizeof(int)) ;
          (*puntero)=cadena[i] ;
          push(pilaAux, puntero) ;

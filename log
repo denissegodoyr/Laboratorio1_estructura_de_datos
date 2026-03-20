@@ -181,3 +181,20 @@ exercises.c:156:30: error: comparison between pointer and integer [-Werror]
       |                              ^~
 cc1: all warnings being treated as errors
 a58add8
+Fri Mar 20 10:59:21 PM UTC 2026: 
+ exercises.c | 7 +------
+ 1 file changed, 1 insertion(+), 6 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:143:30: error: comparison between pointer and integer [-Werror]
+  143 |          if (ultimoParentesis=='(' && cadena[i]!=')') {
+      |                              ^~
+exercises.c:147:30: error: comparison between pointer and integer [-Werror]
+  147 |          if (ultimoParentesis=='[' && cadena[i]!=']') {
+      |                              ^~
+exercises.c:151:30: error: comparison between pointer and integer [-Werror]
+  151 |          if (ultimoParentesis=='{' && cadena[i]!='}') {
+      |                              ^~
+cc1: all warnings being treated as errors
+d4ec612
