@@ -14,3 +14,9 @@ exercises.c:79:15: error: implicit declaration of function ‘createStack’; di
       |               create_stack
 exercises.c:79:15: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
 a975c20
+Fri Mar 20 06:13:01 PM UTC 2026: 
+ exercises.c | 11 ++++++-----
+ 1 file changed, 6 insertions(+), 5 deletions(-)
+ tests:  1|4
+total_score: 10/70
+c40a6fb
