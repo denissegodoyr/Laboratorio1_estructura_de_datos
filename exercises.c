@@ -76,6 +76,25 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
+   Stack* aux=createStack() ; 
+   
+   void* elemento=top(P1) ;
+   while(elemento!=NULL) {
+      push(aux, elemento) ;
+      pop(P1) ;
+      elemento=top(P1) ;
+   }
+   
+   elemento=top(aux) ;
+   while(elemento!=NULL) {
+      push(P2, elemento) ;
+      pop(aux) ;
+      elemento=top(P2) ;
+   }
+
+
+
+   
 }
 
 /*
