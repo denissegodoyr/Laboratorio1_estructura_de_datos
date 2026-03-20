@@ -156,7 +156,7 @@ int parentesisBalanceados(char *cadena) {
       
    }
 
-   if (pilaAux==NULL) return 1 ;
-   return 1;
+   if (top(pilaAux)==NULL) return 1 ;
+   return 0;
 }
 
