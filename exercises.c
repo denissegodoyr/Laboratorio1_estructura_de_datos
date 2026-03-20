@@ -136,7 +136,7 @@ int parentesisBalanceados(char *cadena) {
    
    for(int i=0; i!='\0'; i++) {
       if (cadena[i]==parentesis1 || cadena[i]==corchete1 || cadena[i]==llave1) {
-         char* puntero= (char*) malloc(sizeof(int)) ;
+         char *puntero= (char*) malloc(sizeof(int)) ;
          (*puntero)=cadena[i] ;
          push(puntero) ;
       }
