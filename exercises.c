@@ -142,15 +142,13 @@ int parentesisBalanceados(char *cadena) {
          char *ultimoParentesis=top(pilaAux) ;
          if (cadena[i]==')' && (*ultimoParentesis)=='(') {
             pop(pilaAux) ;
-         } else return 0 ;
-
-         if (cadena[i]==']' && (*ultimoParentesis)=='[') {
+         } else if (cadena[i]==']' && (*ultimoParentesis)=='[') {
             pop(pilaAux) ;
-         } else return 0 ;
-            
-         if (cadena[i]=='}' && (*ultimoParentesis)=='{') {
+         } else if (cadena[i]=='}' && (*ultimoParentesis)=='{') {
             pop(pilaAux) ;
-         } else return 0 ;
+         } 
+         
+         else return 0 ;
          
       }
       
